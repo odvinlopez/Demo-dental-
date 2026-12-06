@@ -1,0 +1,54 @@
+/*
+ * Tema del panel — Clínica Dental Demo.
+ * Cambia estas variables para alinear el panel con la marca de la web.
+ */
+:root {
+  /* Marca */
+  --primary: #2F6B51;          /* verde de la marca (web) */
+  --primary-600: #245640;
+  --primary-700: #173C29;
+  --primary-50: #ebf3ee;
+  --primary-100: #d3e6da;
+  --accent: #3fbf8a;           /* menta */
+  --accent-50: #e6f7ef;
+
+  /* Sidebar */
+  --sidebar-bg: #132a1f;
+  --sidebar-bg-2: #173C29;
+  --sidebar-text: #b9cbc0;
+  --sidebar-text-active: #ffffff;
+  --sidebar-active: rgba(98, 233, 177, .16);
+  --sidebar-width: 252px;
+
+  /* Superficies y texto */
+  --bg: #F5F5F1;
+  --surface: #ffffff;
+  --surface-2: #FBFBF9;
+  --border: #e3e6df;
+  --border-strong: #d0d6cd;
+  --text: #121A15;
+  --text-2: #4b5650;
+  --muted: #7c877f;
+
+  /* Estados (reservados) */
+  --success: #15803d;  --success-50: #e8f6ed;
+  --warning: #b45309;  --warning-50: #fdf3e3;
+  --danger:  #c2410c;  --danger-50:  #fdeee7;
+  --critical:#b91c1c;  --critical-50:#fdecec;
+  --info:    #1d6fb8;  --info-50:    #e8f1fb;
+  --violet:  #6d4fc2;  --violet-50:  #f0ecfb;
+
+  /* Series de gráficos */
+  --series-1: #2F6B51;
+  --series-1-soft: #a9d9c0;
+
+  /* Forma */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(16, 42, 53, .06);
+  --shadow: 0 1px 3px rgba(16, 42, 53, .08), 0 4px 14px rgba(16, 42, 53, .05);
+  --shadow-lg: 0 12px 40px rgba(16, 42, 53, .18);
+  --font: "Outfit", "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
