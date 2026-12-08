@@ -30,7 +30,7 @@
       '<button class="btn" id="exp" style="width:100%;justify-content:center">' + icon('download') + 'Exportar copia (JSON)</button>' +
       '<label class="btn" style="width:100%;justify-content:center">' + icon('upload') + 'Importar copia (JSON)<input type="file" id="imp" accept="application/json,.json" hidden></label>' +
       '<button class="btn danger" id="reset" style="width:100%;justify-content:center">' + icon('refresh') + 'Restablecer datos demo</button></div></div>' +
-      '<div class="card"><div class="card-head"><h3>Acerca de</h3></div><div class="card-body small"><p><b>Panel Clínica Dental Demo</b> · demo sin servidor.</p><p class="muted">HTML + CSS + JavaScript sin dependencias externas. Sincronización en vivo con la web mediante <span class="mono">ClinicaStore.subscribe</span> (evento <span class="mono">storage</span>).</p></div></div></div></div>';
+      '<div class="card"><div class="card-head"><h3>Acerca de</h3></div><div class="card-body small"><p><b>Panel Clínica Los Hermanos</b> · demo sin servidor.</p><p class="muted">HTML + CSS + JavaScript sin dependencias externas. Sincronización en vivo con la web mediante <span class="mono">ClinicaStore.subscribe</span> (evento <span class="mono">storage</span>).</p></div></div></div></div>';
 
     function pintarS() {
       el.querySelector('#sillones').innerHTML = sillones.map(function (s, k) { return '<div class="row" style="margin-bottom:8px;flex-wrap:nowrap"><input data-k="' + k + '" value="' + esc(s) + '" style="flex:1"><button class="btn xs ghost" data-rm="' + k + '"' + (sillones.length < 2 ? ' disabled' : '') + '>' + icon('trash', 'sm') + '</button></div>'; }).join('');

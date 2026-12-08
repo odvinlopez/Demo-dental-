@@ -1,5 +1,5 @@
 /*
- * Clínica Dental Demo — ClinicaStore (demo sin backend).
+ * Clínica Los Hermanos — ClinicaStore (demo sin backend).
  * Persistencia en localStorage bajo la clave 'clh_db_v1', compartida entre /web y /panel.
  * Script clásico: expone window.ClinicaStore.
  *

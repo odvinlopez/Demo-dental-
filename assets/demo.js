@@ -5,7 +5,7 @@
   if (S) try {
     var c = S.getConfig() || {};
     S.setConfig({
-      nombre: 'Clínica Dental Demo', whatsapp: '50200000000', telefono: '+502 0000 0000', email: 'demo@example.com',
+      nombre: 'Clínica Los Hermanos', whatsapp: '50200000000', telefono: '+502 0000 0000', email: 'demo@example.com',
       direccion: 'Dirección de ejemplo, zona 1', ciudad: 'Ciudad ficticia', mapaUrl: '#ubicaciones',
       redes: { facebook: '#', instagram: '#', tiktok: '' },
       sobreNosotros: 'Nacimos con una idea simple: que ir al dentista se sienta como visitar a la familia. Atendemos a niños, jóvenes y adultos con un equipo de especialistas y un trato cercano. (Clínica ficticia de demostración.)',

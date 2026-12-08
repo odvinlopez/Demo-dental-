@@ -37,7 +37,7 @@
   App.logout = function () { localStorage.removeItem(SESION); App.user = null; location.hash = '#/login'; App.render(); };
 
   function renderLogin() {
-    document.body.innerHTML = '<div class="login"><div class="login-art"><div class="brand" style="padding:0"><div class="brand-logo">' + icon('tooth') + '</div><div><b>Clínica Dental Demo</b><span>Panel de control</span></div></div>' +
+    document.body.innerHTML = '<div class="login"><div class="login-art"><div class="brand" style="padding:0"><div class="brand-logo">' + icon('tooth') + '</div><div><b>Clínica Los Hermanos</b><span>Panel de control</span></div></div>' +
       '<div><h2>Toda la clínica, en un solo lugar.</h2><p style="margin-top:12px">Agenda, pacientes, inventario, caja y el contenido de tu sitio web, sincronizados en tiempo real.</p></div>' +
       '<div class="feats"><div>' + icon('calendar') + 'Agenda por sillón</div><div>' + icon('box') + 'Inventario con alertas</div><div>' + icon('wallet') + 'Caja y recibos</div><div>' + icon('globe') + 'Citas desde la web</div></div></div>' +
       '<div class="login-form"><div class="login-card"><h1>Iniciar sesión</h1><p class="muted">Accede al panel de administración.</p>' +
@@ -70,7 +70,7 @@
   /* ---------- Shell ---------- */
   function montarShell() {
     var u = App.user;
-    document.body.innerHTML = '<div class="app"><aside class="sidebar" id="sidebar"><div class="brand"><div class="brand-logo">' + icon('tooth') + '</div><div><b>Clínica Demo</b><span>Panel de control</span></div></div>' +
+    document.body.innerHTML = '<div class="app"><aside class="sidebar" id="sidebar"><div class="brand"><div class="brand-logo">' + icon('tooth') + '</div><div><b>Clínica Los Hermanos</b><span>Panel de control</span></div></div>' +
       '<nav class="nav" id="nav"></nav><div class="sidebar-foot"><button class="btn sm" id="btn-reset">' + icon('refresh', 'sm') + 'Restablecer datos demo</button></div></aside>' +
       '<div class="backdrop" id="backdrop"></div>' +
       '<div class="main"><header class="topbar"><button class="icon-btn menu-btn" id="menu-btn" aria-label="Menú">' + icon('menu') + '</button>' +
@@ -130,7 +130,7 @@
     var nb = App.notifs.filter(function (n) { return !n.leida; }).length;
     var bc = document.getElementById('bell-count');
     if (bc) { bc.textContent = nb; bc.classList.toggle('hidden', !nb); }
-    document.title = (nb ? '(' + nb + ') ' : '') + 'Panel · Clínica Dental Demo';
+    document.title = (nb ? '(' + nb + ') ' : '') + 'Panel · Clínica Los Hermanos';
   }
   App.actualizarBadges = actualizarBadges;
 

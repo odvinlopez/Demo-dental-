@@ -1,5 +1,5 @@
 /*
- * Clínica Dental Demo — datos de ejemplo (demo).
+ * Clínica Los Hermanos — datos de ejemplo (demo).
  * Expone window.ClinicaSeed.generar(fechaBase?) → objeto BD completo.
  * Las fechas son relativas al día actual, así la demo siempre "está viva".
  * Script clásico, sin módulos ni build.
@@ -43,7 +43,7 @@
 
     /* ---------------- Configuración ---------------- */
     var config = {
-      nombre: 'Clínica Dental Demo',
+      nombre: 'Clínica Los Hermanos',
       eslogan: 'Sonrisas sanas para toda la familia',
       telefono: '+502 7765 4321',
       whatsapp: '50255443322',
@@ -69,12 +69,12 @@
         ctaSecundario: 'Ver tratamientos',
         badge: 'Más de 15 años cuidando sonrisas'
       },
-      sobreNosotros: 'Clínica Dental Demo nace con una idea simple: que ir al dentista se sienta como visitar a la familia. Atendemos a niños, jóvenes y adultos con un equipo de especialistas y un trato cercano.',
+      sobreNosotros: 'Clínica Los Hermanos nace con una idea simple: que ir al dentista se sienta como visitar a la familia. Atendemos a niños, jóvenes y adultos con un equipo de especialistas y un trato cercano.',
       moneda: 'GTQ',
       simboloMoneda: 'Q',
       // Ajustes internos del panel (la web puede ignorarlos)
       panel: {
-        razonSocial: 'Clínica Dental Demo, S.A.',
+        razonSocial: 'Clínica Los Hermanos, S.A.',
         nit: '9876543-2',
         sillones: ['Sillón 1', 'Sillón 2', 'Sillón 3'],
         horaApertura: '08:00',

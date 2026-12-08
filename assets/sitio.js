@@ -1,4 +1,4 @@
-/* Clínica Dental Demo — comportamiento del sitio.
+/* Clínica Los Hermanos — comportamiento del sitio.
    1) Interacciones y animaciones (menú, aparición desenfocado → nítido, comparador antes/después).
    2) Conexión con el panel (window.ClinicaStore): textos, horarios, servicios, equipo, testimonios,
       promociones; cita en línea y mensajes de contacto que llegan al panel al instante. */
