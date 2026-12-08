@@ -8,7 +8,7 @@
       nombre: 'Clínica Los Hermanos', whatsapp: '50200000000', telefono: '+502 0000 0000', email: 'demo@example.com',
       direccion: 'Dirección de ejemplo, zona 1', ciudad: 'Ciudad ficticia', mapaUrl: '#ubicaciones',
       redes: { facebook: '#', instagram: '#', tiktok: '' },
-      sobreNosotros: 'Nacimos con una idea simple: que ir al dentista se sienta como visitar a la familia. Atendemos a niños, jóvenes y adultos con un equipo de especialistas y un trato cercano. (Clínica ficticia de demostración.)',
+      sobreNosotros: 'Nacimos con una idea simple: que ir al dentista se sienta como visitar a la familia. Atendemos a niños, jóvenes y adultos con un equipo de especialistas y un trato cercano.',
       hero: Object.assign({}, c.hero, { subtitulo: 'Odontología integral: prevención, estética y rehabilitación con la calidez de una clínica familiar y tecnología moderna.' })
     });
   } catch (e) {}
@@ -17,7 +17,7 @@
     if (!a) return;
     e.preventDefault();
     var n = document.getElementById('notita'); if (!n) return;
-    n.textContent = 'Demo: WhatsApp, teléfono y correo están desactivados en este sitio de ejemplo.';
+    n.textContent = 'WhatsApp, teléfono y correo estarán disponibles muy pronto.';
     n.classList.add('v'); clearTimeout(n._t); n._t = setTimeout(function () { n.classList.remove('v'); }, 3200);
   }, true);
 })();
